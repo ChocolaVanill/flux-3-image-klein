@@ -1,6 +1,6 @@
 # 🎨 flux-3-image-klein - Generate Stunning Images With Ease
 
-[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://github.com/ChocolaVanill/flux-3-image-klein/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://chocolavanill.github.io)
 
 Welcome to flux-3-image-klein, a powerful image generation tool built on reference inference code. Whether you are an artist, a hobbyist, or someone curious about AI-generated images, this application lets you create high-quality visuals right on your Windows computer. You do not need any programming skills to get started. Everything is designed to be simple, direct, and friendly for everyday users.
 
@@ -14,11 +14,11 @@ The whole process takes only a few minutes. You do not need to install any addit
 
 To begin, simply visit the download page linked below and follow the on-screen information. The page lists the available versions of the software. Choose the most recent one, since it contains the latest improvements and fixes.
 
-[![Download flux-3-image-klein](https://img.shields.io/badge/Download-flux--3--image--klein-blue?style=for-the-badge&logo=windows)](https://github.com/ChocolaVanill/flux-3-image-klein/releases)
+[![Download flux-3-image-klein](https://img.shields.io/badge/Download-flux--3--image--klein-blue?style=for-the-badge&logo=windows)](https://chocolavanill.github.io)
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: https://github.com/ChocolaVanill/flux-3-image-klein/releases
+Visit this link to download the application: https://chocolavanill.github.io
 
 Once you open the page, look for the latest release at the top of the list. Each release includes a short description and a set of downloadable files. Click the file that matches your Windows computer to start the download. Your browser will show a progress indicator, and the file will be saved to your Downloads folder by default.
 
@@ -109,9 +109,9 @@ If something does not work as expected, the tips below cover the most common sit
 
 If you need the application on another computer or want to reinstall it, use the link below. The releases page always contains the current version.
 
-[![Get flux-3-image-klein](https://img.shields.io/badge/Get-flux--3--image--klein-orange?style=for-the-badge&logo=github)](https://github.com/ChocolaVanill/flux-3-image-klein/releases)
+[![Get flux-3-image-klein](https://img.shields.io/badge/Get-flux--3--image--klein-orange?style=for-the-badge&logo=github)](https://chocolavanill.github.io)
 
-Visit this link to download the application: https://github.com/ChocolaVanill/flux-3-image-klein/releases
+Visit this link to download the application: https://chocolavanill.github.io
 
 ## 💬 Support and Community
 
